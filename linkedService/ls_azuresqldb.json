@@ -1,0 +1,17 @@
+{
+	"name": "ls_azuresqldb",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "sql-server-tarushi.database.windows.net",
+			"database": "adfprojectsqldb",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "tarushivasishth",
+			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQDNFNTE2RDdGLTY1MDAtNDlGMS1BNjg3LTZFMjY0QzJBRTczMF9lY2ZiNWM4My1lYzk2LTQyMTYtODRmYy0zMmVkNGIzYmU0NjgiDQp9"
+		}
+	}
+}

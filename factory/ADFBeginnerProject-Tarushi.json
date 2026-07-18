@@ -1,0 +1,15 @@
+{
+	"name": "ADFBeginnerProject-Tarushi",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "394034b1-8542-4c2c-ae6c-a2184f255184",
+		"tenantId": "6bead0f4-0353-44a5-b28d-9abd46ea5340"
+	}
+}
